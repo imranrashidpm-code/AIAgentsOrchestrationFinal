@@ -11,6 +11,8 @@ from typing import TextIO
 from dotenv import load_dotenv
 
 from sdlc_crew import (
+import utils.transport
+import utils.session
     load_parallel_jobs_from_json,
     run_parallel_pipelines,
     run_sdlc_then_reporting,
